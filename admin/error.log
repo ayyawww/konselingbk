@@ -1,0 +1,4 @@
+[09-Nov-2025 11:13:26 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in C:\xampp1\htdocs\konselingbk\admin\save_schedule.php:19
+Stack trace:
+#0 {main}
+  thrown in C:\xampp1\htdocs\konselingbk\admin\save_schedule.php on line 19

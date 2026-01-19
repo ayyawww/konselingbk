@@ -1,0 +1,115 @@
+body.report-view {
+    background-color: #fff; /* White background for the report page */
+}
+
+.report-view .card {
+    border: none;
+    box-shadow: none;
+}
+
+.logo-header {
+    position: relative;
+    height: 80px; /* Adjust as needed */
+    margin-bottom: 10px;
+}
+
+.logo-left {
+    position: absolute;
+    top: 0;
+    left: 0;
+    max-width: 70px;
+    max-height: 70px;
+}
+
+.logo-right {
+    position: absolute;
+    top: 0;
+    right: 0;
+    max-width: 70px;
+    max-height: 70px;
+}
+
+.report-header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.report-header h2 {
+    margin: 0;
+    font-size: 16pt;
+}
+
+.report-meta {
+    margin-bottom: 20px;
+}
+
+.form-group-grid {
+    display: grid;
+    grid-template-columns: 180px 10px 1fr;
+    margin-bottom: 0.2rem;
+}
+
+.label-part {
+    font-weight: bold;
+}
+
+.separator-part {
+    text-align: center;
+}
+
+.value-part {
+    border-bottom: none;
+}
+
+.form-control-plaintext {
+    border: none;
+    padding: 0;
+    display: inline-block;
+    width: 100%;
+    vertical-align: baseline;
+}
+
+textarea.form-control-plaintext {
+    resize: none;
+    overflow: hidden;
+    height: auto;
+    min-height: 1em;
+    line-height: 1.1;
+}
+
+h4 {
+    border-bottom: none;
+    padding-bottom: 2px;
+    margin-top: 10px;
+    font-size: 12pt;
+}
+
+.signature-block {
+    margin-top: 30px;
+    text-align: right;
+}
+
+.signature-space {
+    height: 60px;
+}
+
+.signature-name {
+    padding-top: 5px;
+    display: inline-block;
+}
+
+p {
+    margin-bottom: 0.1rem;
+    line-height: 1.1;
+}
+
+/* Custom styles for transparent input/textarea */
+.form-control,
+.form-control-plaintext {
+    background-color: transparent;
+    border: none; /* Remove border for transparent look */
+    box-shadow: none; /* Remove shadow for transparent look */
+    resize: none; /* Prevent resizing of textareas */
+}

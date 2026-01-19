@@ -1,0 +1,58 @@
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  #student_photo {
+    display: none !important;
+  }
+
+  .logo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Align items vertically in the flex container */
+    margin-top: 0; /* Reset any default margin */
+  }
+
+  .logo-header img {
+    print-color-adjust: exact; /* Ensure logos are printed in color */
+    -webkit-print-color-adjust: exact; /* For WebKit browsers */
+  }
+
+  .report-header {
+    text-align: center;
+    margin-top: -50px; /* Adjust this value to move the title up */
+    /* This value will need to be fine-tuned */
+  }
+
+  .signature-block {
+    margin-top: 0 !important; /* Move signature block up */
+  }
+
+  html, body {
+    background: none !important;
+    background-color: transparent !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important; /* Allow content to dictate height */
+    overflow: visible !important; /* Allow content to overflow if needed */
+  }
+
+  /* Ensure all elements within the report also have no background */
+  .card, .card-body, .form-group, .form-group-grid, .label-part, .separator-part, .value-part {
+    background: none !important;
+    background-color: transparent !important;
+    border: none !important; /* Remove borders from cards/forms */
+    box-shadow: none !important; /* Remove shadows */
+  }
+
+  /* Remove any default padding/margin from the main content area */
+  #page-content-wrapper {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Ensure text colors are black for readability */
+  body, h1, h2, h3, h4, h5, h6, p, label, span, div {
+    color: #000 !important;
+  }
+}
